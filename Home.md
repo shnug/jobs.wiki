@@ -1,3 +1,3 @@
 微信群
 
-![](https://user-images.githubusercontent.com/772561/129285834-1bedcf48-a39a-4fc1-9eba-f031ad198ba9.png)
+![image](https://user-images.githubusercontent.com/772561/131230938-e831c380-43c8-4f0f-88a7-92b5eaf49d1a.png)
